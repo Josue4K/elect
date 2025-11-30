@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #E3F2FD;
+    color: #FFFFFF; 
+}
+
+header {
+    background: url('imagenes/holographic-circuit-board-0amzahbmmp2bg9u6.jpg') no-repeat center center/cover;
+    color: #5D99C6;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+    background: #5D99C6; 
+    padding: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu li {
+    position: relative;
+    margin: 0 15px;
+}
+
+.menu a {
+    color: #FFFFFF; /* Cambiado a blanco */
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out, text-shadow 0.3s;
+}
+
+.menu a:hover {
+    color: #1E88E5; 
+}
+
+.submenu ul {
+    display: none;
+    position: absolute;
+    background: #D9D9D9; /* Un gris claro para un diseño elegante */
+    list-style: none;
+    padding: 0;
+    width: 150px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.submenu:hover ul {
+    display: block;
+}
+
+.submenu ul li {
+    padding: 10px;
+}
+
+.submenu ul li a {
+    color: #5D99C6;
+    transition: color 0.3s ease, text-shadow 0.3s;
+}
+
+.submenu ul li a:hover {
+    color: #1E88E5;
+}
+
+iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    background: #FFFFFF; 
+}
+
+footer {
+    background: #F5F5DC; 
+    color:#0099FF; 
+    text-align: center;
+    padding: 2px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    font-size: 14px;
+    border-top: 2px solid #1E88E5; 
+	
+}
+@media (min-width: 900px) {
+  .grid-container {
+    grid-template:
+      "header  header header"  100px
+      "navbar  main   sidebar" auto
+      "footer  footer footer"  100px /
+      200px    auto   200px;
+  }
+}
